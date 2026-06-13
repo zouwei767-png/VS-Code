@@ -1,0 +1,162 @@
+{
+  "repo": "zouwei767-png/VS-Code",
+  "milestone": "Sprint 1",
+  "issues": [
+    {
+      "branch": "feature/fundamental-laws",
+      "title": "Task: feature/fundamental-laws",
+      "body": "对应分支: feature/fundamental-laws\n\n目标:\n- 将元宇宙基础物理/化学/数学定律规格化为可执行规则。\n- 产出验证器规范与示例用例。\n\n参照: metaverse_fundamental_principles.md",
+      "labels": ["milestone","design","fundamental"]
+    },
+    {
+      "branch": "feature/environment-model",
+      "title": "Task: feature/environment-model",
+      "body": "对应分支: feature/environment-model\n\n目标:\n- 定义公元前地球环境参数（大气、气候、水循环、地形）。\n- 产出环境模型数据文件与校验案例。\n\n参照: metaverse_development_roadmap.md",
+      "labels": ["milestone","backend","environment"]
+    },
+    {
+      "branch": "feature/civilization-templates",
+      "title": "Task: feature/civilization-templates",
+      "body": "对应分支: feature/civilization-templates\n\n目标:\n- 把六大区域模板转为引擎实体数据模型（Resource/Building/Role/Event/Tech）。\n- 输出 JSON/YAML 规范与示例。",
+      "labels": ["milestone","design","data"]
+    },
+    {
+      "branch": "feature/rule-engine",
+      "title": "Task: feature/rule-engine",
+      "body": "对应分支: feature/rule-engine\n\n目标:\n- 设计事件/规则引擎架构（条件->执行->结果）。\n- 包含物理/化学一致性检查步骤。",
+      "labels": ["milestone","backend","engine"]
+    },
+    {
+      "branch": "feature/event-model",
+      "title": "Task: feature/event-model",
+      "body": "对应分支: feature/event-model\n\n目标:\n- 定义通用事件类型与资源消耗/产出模型（Production/Conflict/Trade/Ritual/Disaster/Innovation）。",
+      "labels": ["milestone","design","event"]
+    },
+    {
+      "branch": "feature/civilization-evolution",
+      "title": "Task: feature/civilization-evolution",
+      "body": "对应分支: feature/civilization-evolution\n\n目标:\n- 设计文明技术树、社会演化与扩散机制。",
+      "labels": ["milestone","design","evolution"]
+    },
+    {
+      "branch": "feature/scenario-generation",
+      "title": "Task: feature/scenario-generation",
+      "body": "对应分支: feature/scenario-generation\n\n目标:\n- 场景/地图/事件节点的程序化生成器模板。",
+      "labels": ["milestone","backend","generation"]
+    },
+    {
+      "branch": "feature/prototype-simulation",
+      "title": "Task: feature/prototype-simulation",
+      "body": "对应分支: feature/prototype-simulation\n\n目标:\n- 实现最小可运行原型：单区域资源/事件循环与法则校验。",
+      "labels": ["milestone","backend","prototype"]
+    },
+    {
+      "branch": "feature/data-validation",
+      "title": "Task: feature/data-validation",
+      "body": "对应分支: feature/data-validation\n\n目标:\n- 数据一致性检查、Schema 验证与测试用例。",
+      "labels": ["milestone","testing","data"]
+    },
+    {
+      "branch": "feature/region-china",
+      "title": "Task: feature/region-china",
+      "body": "对应分支: feature/region-china\n\n目标:\n- 实现战国中国区域模板的引擎实体与示例场景。",
+      "labels": ["region","china","design"]
+    },
+    {
+      "branch": "feature/region-greece",
+      "title": "Task: feature/region-greece",
+      "body": "对应分支: feature/region-greece\n\n目标:\n- 实现希腊区域模板的引擎实体与示例场景。",
+      "labels": ["region","greece","design"]
+    },
+    {
+      "branch": "feature/region-india",
+      "title": "Task: feature/region-india",
+      "body": "对应分支: feature/region-india\n\n目标:\n- 实现印度区域模板的引擎实体与示例场景。",
+      "labels": ["region","india","design"]
+    },
+    {
+      "branch": "feature/region-americas",
+      "title": "Task: feature/region-americas",
+      "body": "对应分支: feature/region-americas\n\n目标:\n- 实现美洲区域模板的引擎实体与示例场景。",
+      "labels": ["region","americas","design"]
+    },
+    {
+      "branch": "feature/region-central-asia",
+      "title": "Task: feature/region-central-asia",
+      "body": "对应分支: feature/region-central-asia\n\n目标:\n- 实现中亚区域模板的引擎实体与示例场景。",
+      "labels": ["region","central-asia","design"]
+    },
+    {
+      "branch": "feature/region-africa",
+      "title": "Task: feature/region-africa",
+      "body": "对应分支: feature/region-africa\n\n目标:\n- 实现非洲区域模板的引擎实体与示例场景。",
+      "labels": ["region","africa","design"]
+    },
+    {
+      "branch": "feature/physics-chemistry-integration",
+      "title": "Task: feature/physics-chemistry-integration",
+      "body": "对应分支: feature/physics-chemistry-integration\n\n目标:\n- 将基础物理/化学规则整合进规则引擎，并产出测试用例。",
+      "labels": ["milestone","backend","physics"]
+    },
+    {
+      "branch": "feature/tech-tree",
+      "title": "Task: feature/tech-tree",
+      "body": "对应分支: feature/tech-tree\n\n目标:\n- 设计技术树数据结构与样例节点（冶金、农业、水利、航海等）。",
+      "labels": ["design","tech"]
+    },
+    {
+      "branch": "feature/trade-conflict-system",
+      "title": "Task: feature/trade-conflict-system",
+      "body": "对应分支: feature/trade-conflict-system\n\n目标:\n- 定义区域间贸易、冲突与联盟机制的规则与资源影响。",
+      "labels": ["milestone","design","trade"]
+    },
+    {
+      "branch": "feature/visualization-data",
+      "title": "Task: feature/visualization-data",
+      "body": "对应分支: feature/visualization-data\n\n目标:\n- 定义用于可视化（地图、资源流、事件时间轴）的数据接口与示例。",
+      "labels": ["design","visualization"]
+    },
+    {
+      "branch": "feature/ai-npc-behavior",
+      "title": "Task: feature/ai-npc-behavior",
+      "body": "对应分支: feature/ai-npc-behavior\n\n目标:\n- 设计 NPC 感知-决策-执行管线与训练数据接口。",
+      "labels": ["backend","ai"]
+    },
+    {
+      "branch": "feature/economy-governance",
+      "title": "Task: feature/economy-governance",
+      "body": "对应分支: feature/economy-governance\n\n目标:\n- 设计资源经济模型、税制、治理与规则流程。",
+      "labels": ["design","economy"]
+    },
+    {
+      "branch": "feature/persistence-architecture",
+      "title": "Task: feature/persistence-architecture",
+      "body": "对应分支: feature/persistence-architecture\n\n目标:\n- 设计状态持久化、快照与回放机制的数据架构。",
+      "labels": ["backend","persistence"]
+    },
+    {
+      "branch": "feature/testing-and-ethics",
+      "title": "Task: feature/testing-and-ethics",
+      "body": "对应分支: feature/testing-and-ethics\n\n目标:\n- 制定测试计划、物理一致性测试与伦理风险评估流程。",
+      "labels": ["testing","ethics"]
+    },
+    {
+      "branch": "feature/documentation",
+      "title": "Task: feature/documentation",
+      "body": "对应分支: feature/documentation\n\n目标:\n- 编写开发者与用户文档、示例与 SDK 说明。",
+      "labels": ["documentation"]
+    },
+    {
+      "branch": "feature/ci-cd",
+      "title": "Task: feature/ci-cd",
+      "body": "对应分支: feature/ci-cd\n\n目标:\n- 搭建 CI/CD 流水线与自动化测试、格式化、部署脚本。",
+      "labels": ["ci","automation"]
+    },
+    {
+      "branch": "feature/scale-and-precision-specification",
+      "title": "Task: feature/scale-and-precision-specification",
+      "body": "对应分支: feature/scale-and-precision-specification\n\n目标:\n- 明确元宇宙模拟所有关键参数（时空、物理、数值精度、化学、文明、计算）。\n- 定义参数决策流程与基准测试用例。\n- 建立精度 vs 性能权衡矩阵。\n\n参照: metaverse_scale_precision_specification.md",
+      "labels": ["design","specification","parameters"]
+    }
+  ]
+}
